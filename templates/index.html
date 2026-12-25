@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AETHER | DSA Interactive Studio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <header class="header">
+        <div>
+            <h1>AETHER</h1>
+            <p>DSA INTERACTIVE STUDIO</p>
+        </div>
+
+        <span class="live-status">● SYSTEM ONLINE</span>
+    </header>
+
+
+    <!-- HORIZONTAL NAVIGATION -->
+
+    <nav class="navigation">
+
+        <button class="nav-btn active" data-module="sorting">
+            Sorting
+        </button>
+
+        <button class="nav-btn" data-module="searching">
+            Searching
+        </button>
+
+        <button class="nav-btn" data-module="array">
+            Array
+        </button>
+
+        <button class="nav-btn" data-module="linkedlist">
+            Linked List
+        </button>
+
+        <button class="nav-btn" data-module="stack">
+            Stack
+        </button>
+
+        <button class="nav-btn" data-module="queue">
+            Queue
+        </button>
+
+        <button class="nav-btn" data-module="graph">
+            Graph
+        </button>
+
+        <button class="nav-btn" data-module="tree">
+            Binary Tree
+        </button>
+
+        <button class="nav-btn" data-module="avl">
+            AVL Tree
+        </button>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <div class="welcome">
+            <h2 id="moduleTitle">Sorting Visualizer</h2>
+            <p id="moduleDescription">
+                Visualize sorting algorithms step by step.
+            </p>
+        </div>
+
+        <section id="moduleContent"></section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 AETHER | DSA Interactive Studio</p>
+    </footer>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
